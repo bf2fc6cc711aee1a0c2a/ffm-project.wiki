@@ -1,0 +1,11 @@
+== Synchronization of custom resource between control plane and data plane
+
+Today the fleet manager - fleet shard have a mechanism via the fleetshard-sync to request new CRs or CR changes and upload CR status from the data plane to the control plane.
+The data plane to control plane comm was seen as important for the SD arch team.
+
+KCP has a notion of CR synchronization from KCP to the specific Kuibernetes clusters. So some convergence plan  makes sense to discuss.
+
+== Offering a list of customer OSD (and enough credentials)
+
+Today for Managed Connectors, we have a flow ask the user to select an OSD from a list so that it can deploy connectors into it. And some credential steps is done.
+Should this feature be a KCP API or a fleet management API?
