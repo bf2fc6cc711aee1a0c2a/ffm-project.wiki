@@ -1,0 +1,7 @@
+The project follows the https://emmanuelbernard.com/blog/2021/02/10/communicating-within-remote-teams/[communication approach described here]. In a nutshell, mailing list is the key notification channel and chat is an ephemeral channel from which key decisions must be outputed in a document or in the mailing list.
+
+
+The factorized-fleet-manager@googlegroups.com Google Groups which you can https://groups.google.com/g/factorized-fleet-manager[join here].
+This mailing list hosts any important news, decisions taken or subjects being discussed. It is async by nature and more friendly to timezones and more casual contributors.
+
+The https://bf2/zulipchat.com[Zulip chat system] is used for ephemeral and rapid fire conversations. Any key info or decision must also be pushed to the mailing list. Assume that 10% only of the people involved will read you chat conversation.
