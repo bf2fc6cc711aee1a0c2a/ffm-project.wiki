@@ -1,0 +1,12 @@
+Welcome to the ffm-project wiki!
+
+You can find the pages referenced on your right (desktop).
+Please use **asciidoc** as your markup language.
+
+== Important resources and organization info to get started
+
+Join the https://github.com/bf2fc6cc711aee1a0c2a/ffm-project/wiki/How-to-communicate-in-the-project[communication channels].
+
+The project issues are on the https://github.com/bf2fc6cc711aee1a0c2a/ffm-project/issues[ffm-project issue tracker]
+
+The project roadmap is hosted as a https://github.com/orgs/bf2fc6cc711aee1a0c2a/projects/5/views/1[GitHub project]
