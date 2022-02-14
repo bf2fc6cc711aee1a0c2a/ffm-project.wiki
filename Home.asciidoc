@@ -13,4 +13,4 @@ The project roadmap is hosted as a https://github.com/orgs/bf2fc6cc711aee1a0c2a/
 
 Relevant code repositories
 
-* [Go template](https://github.com/bf2fc6cc711aee1a0c2a/fleet-manager-go-template)
+* https://github.com/bf2fc6cc711aee1a0c2a/fleet-manager-go-template[Go template]
