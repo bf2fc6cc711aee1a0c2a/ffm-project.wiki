@@ -10,3 +10,7 @@ Join the https://github.com/bf2fc6cc711aee1a0c2a/ffm-project/wiki/How-to-communi
 The project issues are on the https://github.com/bf2fc6cc711aee1a0c2a/ffm-project/issues[ffm-project issue tracker]
 
 The project roadmap is hosted as a https://github.com/orgs/bf2fc6cc711aee1a0c2a/projects/5/views/1[GitHub project]
+
+Relevant code repositories
+
+* [Go template](https://github.com/bf2fc6cc711aee1a0c2a/fleet-manager-go-template)
